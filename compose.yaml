@@ -6,6 +6,14 @@ services:
     environment:
       NODE_ENV: production
       PORT: 3000
+      DB_AUTO_MIGRATE: "true"
+      PGHOST: db
+      PGPORT: 5432
+      PGDATABASE: paylink
+      PGUSER: paylink
+      PGPASSWORD: paylink_dev_password
+      TREASURY_WALLET_ID: 00000000-0000-0000-0000-000000000002
+      BILLER_DEMO_MODE: "true"
     depends_on:
       db:
         condition: service_healthy
